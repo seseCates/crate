@@ -1,4 +1,4 @@
-# GTFS Realtime for the PATH Train
+# Chloe
 
 This repository hosts a simple Go application
 that reads PATH train realtime data from [Matt Razza's public API](https://github.com/mrazza/path-data)
@@ -62,8 +62,8 @@ There are a couple flags that can be passed to the binary:
 ### Running using Docker
 
 The CI process (using Github actions) builds a Docker image and stores it
-at the `jamespfennell/path-train-gtfs-realtime:latest`
-[tag on Docker Hub](https://hub.docker.com/repository/docker/jamespfennell/path-train-gtfs-realtime).
+at the `jamespfennell/Chloe:latest`
+[tag on Docker Hub](https://hub.docker.com/repository/docker/jamespfennell/Chloe).
 You can also build the Docker image locally by running `docker build .` in the
 root of the repo.
 
@@ -74,8 +74,8 @@ This is a functioning Docker compose configuration that does this:
 version: '3.5'
 
 services:
-  path-train-gtfs-realtime:
-    image: jamespfennell/path-train-gtfs-realtime:latest
+  Chloe:
+    image: jamespfennell/Chloe:latest
     port: 8080:9001
     restart: always
 ```
