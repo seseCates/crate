@@ -1,4 +1,4 @@
-# Chloe
+# crate
 
 This repository hosts a simple Go application
 that reads PATH train realtime data from [Matt Razza's public API](https://github.com/mrazza/path-data)
